@@ -21,6 +21,6 @@
   <project path="device/xiaomi/mi89xx-mainline" name="android_device_xiaomi_mi89xx-mainline" groups="mainline,mainline_device_qcom" remote="Mainline" />
 
   <!-- Xiaomi SDM710 -->
-  <project path="device/xiaomi/mi710-mainline" name="android_device_xiaomi_mi710-mainline" groups="mainline,mainline_device_qcom" remote="Mainline" />
-  <project path="device/xiaomi/pyxis_mainline" name="android_device_xiaomi_pyxis_mainline" groups="mainline,mainline_device_qcom" remote="Mainline" />
+  <project path="device/xiaomi/mi710-mainline" name="android_device_xiaomi_mi710-mainline" groups="mainline,mainline_device_qcom" remote="Mainline-sdm710" />
+  <project path="device/xiaomi/pyxis_mainline" name="android_device_xiaomi_pyxis_mainline" groups="mainline,mainline_device_qcom" remote="Mainline-sdm710" />
 </manifest>
