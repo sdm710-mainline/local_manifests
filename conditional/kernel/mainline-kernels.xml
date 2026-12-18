@@ -14,7 +14,7 @@
   <project path="kernel/mainline/msm8956-mainline" name="msm8956-mainline/linux" groups="mainline,mainline_device_qcom,mainline_kernel" remote="codeberg(FIXME)" revision="FIXME" />
   <project path="kernel/mainline/msm8998-mainline" name="msm8998-mainline/linux" groups="mainline,mainline_device_qcom,mainline_kernel" remote="github" revision="qcom-msm8998-6.1.y" />
   <project path="kernel/mainline/msm89x7-mainline" name="msm89x7-mainline/linux" groups="mainline,mainline_device_qcom,mainline_kernel" remote="github" revision="FIXME" />
-  <project path="kernel/mainline/sdm670-mainline" name="ellyq/sdm710-mainline" groups="mainline,mainline_device_qcom,mainline_kernel" remote="github" revision="on-stable" />
+  <project path="kernel/mainline/sdm670-mainline" name="sdm710-mainline/kernel" groups="mainline,mainline_device_qcom,mainline_kernel" remote="github" revision="lineage-24.0" />
   <project path="kernel/mainline/sm7150-mainline" name="sm7150-mainline/linux" groups="mainline,mainline_device_qcom,mainline_kernel" remote="github" revision="FIXME" />
 -->
 </manifest>
