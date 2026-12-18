@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <!-- AI agent resources -->
-  <project path="agents" name="android_agents" groups="mainline" remote="Mainline" revision="master" >
+  <project path="agents" name="android_agents" groups="mainline" remote="Mainline-sdm710" revision="master" >
     <linkfile src="AGENTS.md" dest="AGENTS.md" />
     <linkfile src="AGENTS.md" dest="CLAUDE.md" />
     <linkfile src="AGENTS.md" dest="GEMINI.md" />
