@@ -15,4 +15,8 @@
   <remote name="Mainline-dep-LineageOS"
           fetch="https://github.com/LineageOS"
           revision="lineage-24.0" />
+
+  <remote name="Mainline-sdm710"
+          fetch="https://github.com/sdm710-mainline"
+          revision="lineage-24.0" />
 </manifest>
