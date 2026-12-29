@@ -8,6 +8,10 @@
   <project path="hardware/mainline/qcom" name="android_hardware_mainline_qcom" groups="mainline" remote="Mainline" />
   <project path="hardware/mainline/qcom-experimental" name="android_hardware_mainline_qcom-experimental" groups="mainline" remote="Mainline" />
 
+  <!-- Radio HAL stack: qrild -->
+  <project path="hardware/mainline/aospm/libqril" name="android_hardware_mainline_aospm_libqril" groups="mainline" remote="Mainline" />
+  <project path="hardware/mainline/aospm/qrild" name="android_hardware_mainline_aospm_qrild" groups="mainline" remote="Mainline" />
+
   <!-- Misc -->
   <project path="hardware/sony/timekeep" name="android_hardware_sony_timekeep" groups="mainline,mainline_device_qcom" remote="Mainline" />
 
